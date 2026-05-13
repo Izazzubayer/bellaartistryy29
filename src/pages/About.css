@@ -1,0 +1,154 @@
+.about-page {
+  width: 100%;
+}
+
+.about-hero {
+  padding: 6rem 0;
+  overflow: hidden;
+}
+
+.about-hero-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .about-hero-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+  }
+}
+
+.about-image-wrapper {
+  position: relative;
+}
+
+.portrait-img-element {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-subtle);
+}
+
+.accent-box {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--gold-primary);
+  z-index: 1;
+  border-radius: var(--radius-sm);
+}
+
+.about-hero-text h1 {
+  margin-bottom: 0.5rem;
+}
+
+.artist-name {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.lead-text {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.about-hero-text p {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+/* Philosophy */
+.philosophy-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mb-4 {
+  margin-bottom: 2rem;
+}
+
+.philosophy-text {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-style: italic;
+  color: var(--text-primary);
+  line-height: 1.6;
+  margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+  .philosophy-text {
+    font-size: 2.2rem;
+  }
+}
+
+/* Creds */
+.creds-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .creds-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.cred-card {
+  background: var(--white);
+  padding: 3rem;
+  box-shadow: var(--shadow-subtle);
+  border-radius: var(--radius-sm);
+  border-top: 3px solid var(--gold-primary);
+}
+
+.mb-3 {
+  margin-bottom: 1.5rem;
+}
+
+.cred-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.cred-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cred-card li {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.cred-card li::before {
+  content: "•";
+  color: var(--gold-primary);
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+  top: -2px;
+}
